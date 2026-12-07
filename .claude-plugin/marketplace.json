@@ -1,0 +1,26 @@
+{
+  "name": "mes-skills",
+  "owner": {
+    "name": "mes-skills"
+  },
+  "metadata": {
+    "description": "Catalogue personnel de skills sans marketplace officielle."
+  },
+  "plugins": [
+    {
+      "name": "video-shotcraft",
+      "description": "Craft cinematic product videos with Remotion using shot recipes, motion previews, reusable components, SFX, and a production-ready template.",
+      "source": {
+        "source": "github",
+        "repo": "Vincentwei1021/video-shotcraft"
+      },
+      "version": "1.0.0",
+      "author": { "name": "Wei Yihao" },
+      "homepage": "https://vincentwei1021.github.io/video-shotcraft/",
+      "repository": "https://github.com/Vincentwei1021/video-shotcraft",
+      "license": "Apache-2.0",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}
