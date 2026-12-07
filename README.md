@@ -8,4 +8,4 @@ Catalogue personnel (marketplace) pour installer dans Claude des skills dont le 
 
 Le dépôt d'origine n'a plus de `plugin.json` : l'entrée utilise `"strict": false`, la description du plug-in est donc ici.
 
-Ajout : claude.ai → Plug-ins → Ajouter → Ajouter une marketplace → `<ton-compte-github>/mes-skills-marketplace`.
+Ajout : claude.ai → Plug-ins → Ajouter → Ajouter une marketplace → `ACPF-cmyk/mes-skills-marketplace`.
